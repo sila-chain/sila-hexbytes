@@ -1,4 +1,4 @@
 def test_import_and_version():
-    import hexbytes
+    import sila_hexbytes
 
-    assert isinstance(hexbytes.__version__, str)
+    assert isinstance(sila_hexbytes.__version__, str)

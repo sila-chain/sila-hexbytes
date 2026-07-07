@@ -3,20 +3,20 @@ requires = ["setuptools>=75", "wheel", "setuptools_scm[toml]>=8"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "hexbytes"
+name = "sila-hexbytes"
 dynamic = ["version"]
-description = "hexbytes: Python `bytes` subclass that decodes hex, with a readable console output"
+description = "sila_hexbytes: Python `bytes` subclass that decodes hex, with a readable console output"
 readme = "README.md"
 requires-python = ">=3.10,<4"
 license = "MIT"
 authors = [
-    { name = "The Ethereum Foundation", email = "snakecharmers@ethereum.org" },
-    { name = "ApeWorX Collective", email = "admin@apeworx.io" },
+    { name = "Sila Foundation", email = "dev@sila.org" },
+    { name = "Sila Foundation", email = "dev@sila.org" },
 ]
 maintainers = [
-    { name = "ApeWorX Collective", email = "admin@apeworx.io" },
+    { name = "Sila Foundation", email = "dev@sila.org" },
 ]
-keywords = ["ethereum"]
+keywords = ["sila"]
 classifiers = [
     "Development Status :: 5 - Production/Stable",
     "Intended Audience :: Developers",
@@ -31,14 +31,14 @@ classifiers = [
 dependencies = []
 
 [project.urls]
-Homepage = "https://github.com/ApeWorX/hexbytes"
-Repository = "https://github.com/ApeWorX/hexbytes.git"
-Issues = "https://github.com/ApeWorX/hexbytes/issues"
-Documentation = "https://hexbytes.readthedocs.io/"
+Homepage = "https://github.com/sila-chain/sila-hexbytes"
+Repository = "https://github.com/sila-chain/sila-hexbytes.git"
+Issues = "https://github.com/sila-chain/sila-hexbytes/issues"
+Documentation = "https://sila-hexbytes.readthedocs.io/"
 
 [dependency-groups]
 test = [
-    "eth_utils>=2.0.0",
+    "sil_utils>=2.0.0",
     "hypothesis>=3.44.24",
     "pytest>=7.0.0",
     "pytest-xdist>=2.4.0",
@@ -68,7 +68,7 @@ dev = [
 exclude = ["scripts", "scripts.*", "tests", "tests.*"]
 
 [tool.setuptools.package-data]
-hexbytes = ["py.typed"]
+sila_hexbytes = ["py.typed"]
 
 [tool.setuptools_scm]
 fallback_version = "2.0.0b1"
@@ -152,7 +152,7 @@ ignore = [
 convention = "pep257"
 
 [tool.ruff.lint.isort]
-known-first-party = ["hexbytes"]
+known-first-party = ["sila_hexbytes"]
 known-third-party = ["hypothesis", "pytest"]
 
 [tool.ruff.format]

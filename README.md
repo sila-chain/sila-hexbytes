@@ -1,19 +1,19 @@
-# HexBytes
+# SilaHexBytes
 
 [![Join the conversation on Discord](https://img.shields.io/discord/809793915578089484?color=blue&label=chat&logo=discord&logoColor=white)](https://discord.gg/GHryRvPB84)
-[![Build Status](https://github.com/ApeWorX/hexbytes/actions/workflows/test.yaml/badge.svg)](https://github.com/ApeWorX/hexbytes/actions/workflows/test.yaml)
-[![PyPI version](https://badge.fury.io/py/hexbytes.svg)](https://badge.fury.io/py/hexbytes)
-[![Python versions](https://img.shields.io/pypi/pyversions/hexbytes.svg)](https://pypi.python.org/pypi/hexbytes)
-[![Docs build](https://readthedocs.org/projects/hexbytes/badge/?version=latest)](https://hexbytes.readthedocs.io/en/latest/?badge=latest)
+[![Build Status](https://github.com/sila-chain/sila-hexbytes/actions/workflows/test.yaml/badge.svg)](https://github.com/sila-chain/sila-hexbytes/actions/workflows/test.yaml)
+[![PyPI version](https://badge.fury.io/py/sila_hexbytes.svg)](https://badge.fury.io/py/sila_hexbytes)
+[![Python versions](https://img.shields.io/pypi/pyversions/sila_hexbytes.svg)](https://pypi.python.org/pypi/sila_hexbytes)
+[![Docs build](https://readthedocs.org/projects/sila_hexbytes/badge/?version=latest)](https://sila-hexbytes.readthedocs.io/en/latest/?badge=latest)
 
 Python `bytes` subclass that decodes hex, with a readable console output
 
-Read the [documentation](https://hexbytes.readthedocs.io/).
+Read the [documentation](https://sila-hexbytes.readthedocs.io/).
 
-View the [change log](https://hexbytes.readthedocs.io/en/latest/release_notes.html).
+View the [change log](https://sila-hexbytes.readthedocs.io/en/latest/release_notes.html).
 
 ## Installation
 
 ```sh
-python -m pip install hexbytes
+python -m pip install sila_hexbytes
 ```

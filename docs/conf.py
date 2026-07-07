@@ -1,4 +1,4 @@
-# HexBytes documentation build configuration file, created by
+# SilaHexBytes documentation build configuration file, created by
 # sphinx-quickstart on Thu Oct 16 20:43:24 2014.
 #
 # This file is execfile()d with the current directory set to its
@@ -45,10 +45,10 @@ source_suffix = ".rst"
 master_doc = "index"
 
 # General information about the project.
-project = "HexBytes"
-copyright = "2020-2025, The Ethereum Foundation"
+project = "SilaHexBytes"
+copyright = "2020-2025, Sila Foundation"
 
-__version__ = package_version("hexbytes")
+__version__ = package_version("sila_hexbytes")
 # The version info for the project you're documenting, acts as replacement for
 # |version| and |release|, also used in various other places throughout the
 # built documents.
@@ -181,7 +181,7 @@ html_theme = "sphinx_rtd_theme"
 # html_file_suffix = None
 
 # Output file base name for HTML help builder.
-htmlhelp_basename = "hexbytesdocs"
+htmlhelp_basename = "sila_hexbytesdocs"
 
 
 # -- Options for LaTeX output ---------------------------------------------
@@ -203,9 +203,9 @@ latex_elements = {
 latex_documents = [
     (
         "index",
-        "hexbytes.tex",
-        "HexBytes Documentation",
-        "The Ethereum Foundation",
+        "sila_hexbytes.tex",
+        "SilaHexBytes Documentation",
+        "Sila Foundation",
         "manual",
     ),
 ]
@@ -238,9 +238,9 @@ latex_documents = [
 man_pages = [
     (
         "index",
-        "hexbytes",
-        "HexBytes Documentation",
-        ["The Ethereum Foundation"],
+        "sila_hexbytes",
+        "SilaHexBytes Documentation",
+        ["Sila Foundation"],
         1,
     )
 ]
@@ -257,10 +257,10 @@ man_pages = [
 texinfo_documents = [
     (
         "index",
-        "HexBytes",
-        "HexBytes Documentation",
-        "The Ethereum Foundation",
-        "HexBytes",
+        "SilaHexBytes",
+        "SilaHexBytes Documentation",
+        "Sila Foundation",
+        "SilaHexBytes",
         "Python `bytes` subclass that decodes hex, with a readable console output",
         "Miscellaneous",
     ),

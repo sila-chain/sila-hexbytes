@@ -3,9 +3,9 @@ from importlib.metadata import (
 )
 
 from .main import (
-    HexBytes,
+    SilaHexBytes,
 )
 
-__all__ = ["HexBytes"]
+__all__ = ["SilaHexBytes"]
 
-__version__ = __version("hexbytes")
+__version__ = __version("sila_hexbytes")

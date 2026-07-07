@@ -85,17 +85,17 @@ qthelp:
 	@echo
 	@echo "Build finished; now you can run "qcollectiongenerator" with the" \
 	      ".qhcp project file in $(BUILDDIR)/qthelp, like this:"
-	@echo "# qcollectiongenerator $(BUILDDIR)/qthelp/hexbytes.qhcp"
+	@echo "# qcollectiongenerator $(BUILDDIR)/qthelp/sila_hexbytes.qhcp"
 	@echo "To view the help file:"
-	@echo "# assistant -collectionFile $(BUILDDIR)/qthelp/hexbytes.qhc"
+	@echo "# assistant -collectionFile $(BUILDDIR)/qthelp/sila_hexbytes.qhc"
 
 devhelp:
 	$(SPHINXBUILD) -b devhelp $(ALLSPHINXOPTS) $(BUILDDIR)/devhelp
 	@echo
 	@echo "Build finished."
 	@echo "To view the help file:"
-	@echo "# mkdir -p $$HOME/.local/share/devhelp/hexbytes"
-	@echo "# ln -s $(BUILDDIR)/devhelp $$HOME/.local/share/devhelp/hexbytes"
+	@echo "# mkdir -p $$HOME/.local/share/devhelp/sila_hexbytes"
+	@echo "# ln -s $(BUILDDIR)/devhelp $$HOME/.local/share/devhelp/sila_hexbytes"
 	@echo "# devhelp"
 
 epub:

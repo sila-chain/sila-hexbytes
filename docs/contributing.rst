@@ -3,7 +3,7 @@ Contributing
 
 Thank you for your interest in contributing! We welcome all contributions no matter
 their size. Please read along to learn how to get started. If you get stuck, feel free
-to ask for help in `Ethereum Python Discord server <https://discord.gg/GHryRvPB84>`_.
+to ask for help in `Sila Python Discord server <https://discord.gg/GHryRvPB84>`_.
 
 Setting the stage
 ~~~~~~~~~~~~~~~~~
@@ -13,8 +13,8 @@ development machine:
 
 .. code:: sh
 
-    git clone git@github.com:your-github-username/hexbytes.git
-    cd hexbytes
+    git clone git@github.com:your-github-username/sila_hexbytes.git
+    cd sila_hexbytes
 
 Next, install the development dependencies with
 `uv <https://docs.astral.sh/uv/>`_. The ``dev`` dependency group is installed
@@ -61,7 +61,7 @@ Documentation
 
 Good documentation will lead to quicker adoption and happier users. Please check out our
 guide on
-`how to create documentation for the Python Ethereum ecosystem <https://github.com/ethereum/snake-charmers-tactical-manual/blob/main/documentation.md>`_.
+`how to create documentation for the Python Sila ecosystem <https://github.com/sila/snake-charmers-tactical-manual/blob/main/documentation.md>`_.
 
 Pull Requests
 ~~~~~~~~~~~~~

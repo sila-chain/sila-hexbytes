@@ -1,7 +1,7 @@
-HexBytes
+SilaHexBytes
 --------
 
-HexBytes is a *very* thin wrapper around the python built-in ``bytes`` class.
+SilaHexBytes is a *very* thin wrapper around the python built-in ``bytes`` class.
 
 It adds these features:
 
@@ -22,14 +22,14 @@ Installation
 
 .. code-block:: bash
 
-    python -m pip install hexbytes
+    python -m pip install sila_hexbytes
 
 
 .. toctree::
    :maxdepth: 1
    :caption: General
 
-   Usage<hexbytes>
+   Usage<sila_hexbytes>
    release_notes
 
 .. toctree::

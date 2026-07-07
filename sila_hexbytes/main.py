@@ -18,7 +18,7 @@ if TYPE_CHECKING:
 BytesLike = bool | bytearray | bytes | int | str | memoryview
 
 
-class HexBytes(bytes):
+class SilaHexBytes(bytes):
     """
     Thin wrapper around the python built-in :class:`bytes` class.
 
@@ -29,7 +29,7 @@ class HexBytes(bytes):
         3. ``to_0x_hex`` returns a 0x-prefixed hex string
     """
 
-    def __new__(cls, val: BytesLike) -> "HexBytes":
+    def __new__(cls, val: BytesLike) -> "SilaHexBytes":
         bytesval = to_bytes(val)
         return super().__new__(cls, bytesval)
 
@@ -38,12 +38,12 @@ class HexBytes(bytes):
         ...
 
     @overload  # noqa: F811
-    def __getitem__(self, key: slice) -> "HexBytes":  # noqa: F811
+    def __getitem__(self, key: slice) -> "SilaHexBytes":  # noqa: F811
         ...
 
     def __getitem__(  # noqa: F811
         self, key: "SupportsIndex | slice"
-    ) -> "int | bytes | HexBytes":
+    ) -> "int | bytes | SilaHexBytes":
         result = super().__getitem__(key)
         if hasattr(result, "hex"):
             return type(self)(result)
@@ -51,7 +51,7 @@ class HexBytes(bytes):
             return result
 
     def __repr__(self) -> str:
-        return f"HexBytes({'0x' + self.hex()!r})"
+        return f"SilaHexBytes({'0x' + self.hex()!r})"
 
     def to_0x_hex(self) -> str:
         """
@@ -61,10 +61,10 @@ class HexBytes(bytes):
 
     def __reduce__(
         self,
-    ) -> tuple[Callable[..., bytes], tuple[type["HexBytes"], bytes]]:
+    ) -> tuple[Callable[..., bytes], tuple[type["SilaHexBytes"], bytes]]:
         """
         An optimized ``__reduce__`` that bypasses the input validation in
-        ``HexBytes.__new__`` since an existing HexBytes instance has already been
+        ``SilaHexBytes.__new__`` since an existing SilaHexBytes instance has already been
         validated when created.
         """
         return bytes.__new__, (type(self), bytes(self))
